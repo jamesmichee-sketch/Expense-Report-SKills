@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/README.md
+!/Expense_Report_Prompts.pdf
+!/skills/
+!/skills/*/
+!/skills/*/SKILL.md
+!/skills/*/agents/
+!/skills/*/agents/openai.yaml
+!/skills/*/references/
+!/skills/*/references/*.md
+!/skills/*/scripts/
+!/skills/*/scripts/check.py
+!/skills/*/test_expenses.py
+!/skills/*/assets/
+!/skills/*/assets/example.json
